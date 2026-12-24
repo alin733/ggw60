@@ -3,7 +3,7 @@
 
   var cfg = window.GGW_FORM || {};
   var endpoint = cfg.endpoint || '';
-  var contact = cfg.contact || 'GGW6.0';
+  var contact = cfg.contact || '85942099';
   var form = document.getElementById('lead-form');
   if (!form) return;
 
