@@ -1,4 +1,4 @@
 ﻿User-agent: *
 Allow: /
 
-Sitemap: https://www.liuhechuzu.com/sitemap.xml
+Sitemap: https://ad.liuhechuzu.com/sitemap.xml
