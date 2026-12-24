@@ -1,4 +1,4 @@
-(function () {
+﻿(function () {
   'use strict';
 
   var cfg = window.GGW_FORM || {};
@@ -46,7 +46,7 @@
   if (copyBtn) {
     copyBtn.addEventListener('click', function () {
       copyText(contact).then(function () {
-        say('ok', '已复制：' + contact + '。打开微信或 QQ 粘贴添加。');
+        say('ok', '已复制：' + contact + '。打开 QQ 粘贴添加。');
       }, function () {
         say('bad', '复制失败，请手动记下：' + contact);
       });
